@@ -1,0 +1,182 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.minitok"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->[:flutter] F:\GAME\technology\claudecode\flutter_module\.android\Flutter\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:5-67
+11-->[:flutter] F:\GAME\technology\claudecode\flutter_module\.android\Flutter\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:9:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->[androidx.media3:media3-common:1.2.1] C:\Users\pikachu\.gradle\caches\8.13\transforms\93827010be36369accc87a43f0e2ce73\transformed\jetified-media3-common-1.2.1\AndroidManifest.xml:22:5-79
+12-->[androidx.media3:media3-common:1.2.1] C:\Users\pikachu\.gradle\caches\8.13\transforms\93827010be36369accc87a43f0e2ce73\transformed\jetified-media3-common-1.2.1\AndroidManifest.xml:22:22-76
+13
+14    <permission
+14-->[androidx.core:core:1.15.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\36196e34e6235b5cc0f7cb83f4718a45\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+15        android:name="com.example.minitok.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+15-->[androidx.core:core:1.15.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\36196e34e6235b5cc0f7cb83f4718a45\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+16        android:protectionLevel="signature" />
+16-->[androidx.core:core:1.15.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\36196e34e6235b5cc0f7cb83f4718a45\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+17
+18    <uses-permission android:name="com.example.minitok.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+18-->[androidx.core:core:1.15.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\36196e34e6235b5cc0f7cb83f4718a45\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+18-->[androidx.core:core:1.15.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\36196e34e6235b5cc0f7cb83f4718a45\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+19
+20    <application
+20-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:4:5-29:19
+21        android:name="com.example.minitok.MiniTokApp"
+21-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:5:9-35
+22        android:allowBackup="true"
+22-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:6:9-35
+23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+23-->[androidx.core:core:1.15.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\36196e34e6235b5cc0f7cb83f4718a45\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+24        android:debuggable="true"
+25        android:extractNativeLibs="false"
+26        android:icon="@drawable/ic_launcher"
+26-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:7:9-45
+27        android:label="MiniTok"
+27-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:8:9-32
+28        android:roundIcon="@drawable/ic_launcher_round"
+28-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:9:9-56
+29        android:supportsRtl="true"
+29-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:10:9-35
+30        android:testOnly="true"
+31        android:theme="@style/Theme.MiniTok" >
+31-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:11:9-45
+32        <activity
+32-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:13:9-22:20
+33            android:name="com.example.minitok.MainActivity"
+33-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:14:13-41
+34            android:exported="true"
+34-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:15:13-36
+35            android:theme="@style/Theme.MiniTok" >
+35-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:16:13-49
+36            <intent-filter>
+36-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:17:13-21:29
+37                <action android:name="android.intent.action.MAIN" />
+37-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:18:17-69
+37-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:18:25-66
+38
+39                <category android:name="android.intent.category.LAUNCHER" />
+39-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:20:17-77
+39-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:20:27-74
+40            </intent-filter>
+41        </activity>
+42        <activity
+42-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:24:9-27:52
+43            android:name="com.example.minitok.flutter.FlutterHostActivity"
+43-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:25:13-56
+44            android:exported="false"
+44-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:26:13-37
+45            android:theme="@style/Theme.MiniTok" />
+45-->F:\GAME\technology\claudecode\app\src\main\AndroidManifest.xml:27:13-49
+46
+47        <meta-data
+47-->[:flutter] F:\GAME\technology\claudecode\flutter_module\.android\Flutter\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:12:9-14:38
+48            android:name="flutterProjectType"
+48-->[:flutter] F:\GAME\technology\claudecode\flutter_module\.android\Flutter\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:13:13-46
+49            android:value="module" />
+49-->[:flutter] F:\GAME\technology\claudecode\flutter_module\.android\Flutter\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:14:13-35
+50        <!--
+51           Don't delete the meta-data below.
+52           It is used by the Flutter tool to generate GeneratedPluginRegistrant.java
+53        -->
+54        <meta-data
+54-->[:flutter] F:\GAME\technology\claudecode\flutter_module\.android\Flutter\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:19:9-21:33
+55            android:name="flutterEmbedding"
+55-->[:flutter] F:\GAME\technology\claudecode\flutter_module\.android\Flutter\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:20:13-44
+56            android:value="2" />
+56-->[:flutter] F:\GAME\technology\claudecode\flutter_module\.android\Flutter\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:21:13-30
+57
+58        <activity
+58-->[androidx.compose.ui:ui-tooling-android:1.9.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\58efea7e64a8b61fc26d415b903c3b69\transformed\jetified-ui-tooling\AndroidManifest.xml:23:9-25:39
+59            android:name="androidx.compose.ui.tooling.PreviewActivity"
+59-->[androidx.compose.ui:ui-tooling-android:1.9.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\58efea7e64a8b61fc26d415b903c3b69\transformed\jetified-ui-tooling\AndroidManifest.xml:24:13-71
+60            android:exported="true" />
+60-->[androidx.compose.ui:ui-tooling-android:1.9.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\58efea7e64a8b61fc26d415b903c3b69\transformed\jetified-ui-tooling\AndroidManifest.xml:25:13-36
+61
+62        <uses-library
+62-->[androidx.window:window:1.2.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\56b052825c02841b43363017b0c8248a\transformed\jetified-window-1.2.0\AndroidManifest.xml:23:9-25:40
+63            android:name="androidx.window.extensions"
+63-->[androidx.window:window:1.2.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\56b052825c02841b43363017b0c8248a\transformed\jetified-window-1.2.0\AndroidManifest.xml:24:13-54
+64            android:required="false" />
+64-->[androidx.window:window:1.2.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\56b052825c02841b43363017b0c8248a\transformed\jetified-window-1.2.0\AndroidManifest.xml:25:13-37
+65        <uses-library
+65-->[androidx.window:window:1.2.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\56b052825c02841b43363017b0c8248a\transformed\jetified-window-1.2.0\AndroidManifest.xml:26:9-28:40
+66            android:name="androidx.window.sidecar"
+66-->[androidx.window:window:1.2.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\56b052825c02841b43363017b0c8248a\transformed\jetified-window-1.2.0\AndroidManifest.xml:27:13-51
+67            android:required="false" />
+67-->[androidx.window:window:1.2.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\56b052825c02841b43363017b0c8248a\transformed\jetified-window-1.2.0\AndroidManifest.xml:28:13-37
+68
+69        <provider
+69-->[androidx.emoji2:emoji2:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\43d987736c460c85d66e193a58dd8d48\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+70            android:name="androidx.startup.InitializationProvider"
+70-->[androidx.emoji2:emoji2:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\43d987736c460c85d66e193a58dd8d48\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:25:13-67
+71            android:authorities="com.example.minitok.androidx-startup"
+71-->[androidx.emoji2:emoji2:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\43d987736c460c85d66e193a58dd8d48\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:26:13-68
+72            android:exported="false" >
+72-->[androidx.emoji2:emoji2:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\43d987736c460c85d66e193a58dd8d48\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:27:13-37
+73            <meta-data
+73-->[androidx.emoji2:emoji2:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\43d987736c460c85d66e193a58dd8d48\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+74                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+74-->[androidx.emoji2:emoji2:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\43d987736c460c85d66e193a58dd8d48\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:30:17-75
+75                android:value="androidx.startup" />
+75-->[androidx.emoji2:emoji2:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\43d987736c460c85d66e193a58dd8d48\transformed\jetified-emoji2-1.4.0\AndroidManifest.xml:31:17-49
+76            <meta-data
+76-->[androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\6a823ea70e34880a2c7e9c8ae04defa6\transformed\jetified-lifecycle-process-2.10.0\AndroidManifest.xml:29:13-31:52
+77                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+77-->[androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\6a823ea70e34880a2c7e9c8ae04defa6\transformed\jetified-lifecycle-process-2.10.0\AndroidManifest.xml:30:17-78
+78                android:value="androidx.startup" />
+78-->[androidx.lifecycle:lifecycle-process:2.10.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\6a823ea70e34880a2c7e9c8ae04defa6\transformed\jetified-lifecycle-process-2.10.0\AndroidManifest.xml:31:17-49
+79            <meta-data
+79-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+80                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+80-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+81                android:value="androidx.startup" />
+81-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+82        </provider>
+83
+84        <receiver
+84-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+85            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+86            android:directBootAware="false"
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+87            android:enabled="true"
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+88            android:exported="true"
+88-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+89            android:permission="android.permission.DUMP" >
+89-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+90            <intent-filter>
+90-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+91                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+91-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+92            </intent-filter>
+93            <intent-filter>
+93-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+94                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+94-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+95            </intent-filter>
+96            <intent-filter>
+96-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+97                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+97-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+98            </intent-filter>
+99            <intent-filter>
+99-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+100                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+100-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\pikachu\.gradle\caches\8.13\transforms\61c0e38a47dee5049bdaddc9be36a3ee\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+101            </intent-filter>
+102        </receiver>
+103    </application>
+104
+105</manifest>
